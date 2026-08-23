@@ -219,7 +219,7 @@ Normalisation is applied per line, in this order:
    text toward what is physically on the stone.
 3. **Restorations retained.** Square brackets are stripped but their
    contents kept, so `[H]SE` becomes `HSE`. This is the one respect in
-   which the output is not strictly diplomatic: it retains letters that
+   which the output is not strictly as what may be visible in the actual inscription: it retains letters that
    are the editor's reconstruction rather than surviving text.
 4. **u normalised to V**, and the text uppercased, restoring majuscule
    epigraphic convention.
