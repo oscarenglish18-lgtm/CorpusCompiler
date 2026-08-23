@@ -301,6 +301,4 @@ Known constraints:
 ## Licence and citation
 
 Licensed under the [MIT License](LICENSE).
-EDCS itself should be cited separately. The database is edited by
-Manfred Clauss, Anne Kolb, Wolfgang Slaby and Barbara Woitas, and is
-continuously revised — record the date of your export.
+EDCS itself should be cited separately. 
