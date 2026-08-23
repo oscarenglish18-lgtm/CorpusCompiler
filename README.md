@@ -221,8 +221,7 @@ Normalisation is applied per line, in this order:
    contents kept, so `[H]SE` becomes `HSE`. This is the one respect in
    which the output is not strictly as what may be visible in the actual inscription: it retains letters that
    are the editor's reconstruction rather than surviving text.
-4. **u normalised to V**, and the text uppercased, restoring majuscule
-   epigraphic convention.
+4. **u normalised to V**, and the text uppercased, as is accurate in Roman epigrapahy.
 5. **Abbreviations compacted.** Around thirty sequences common in
    funerary epigraphy are joined into single tokens — `D M S` becomes
    `DMS`, `P V A` becomes `PVA`, `H S E` becomes `HSE`. Without this,
