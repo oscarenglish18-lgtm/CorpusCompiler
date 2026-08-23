@@ -232,10 +232,7 @@ Normalisation is applied per line, in this order:
 Inscriptions reduced to nothing by cleaning are dropped. Duplicate EDCS
 IDs are removed, keeping the first occurrence.
 
-**These decisions are analytical, not neutral.** Any study using the
-Compiler should state them, because they determine what the resulting
-counts mean.
-
+**These decisions are analytical, not neutral.** 
 ## Filters
 
 Applied in this order, before selection:
